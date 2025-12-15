@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Playgrounds</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">dan</script>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Font Goggle CDN  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Animate CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="bg-[#F8F8F3] font-[poppins]">
+    <header class="flex flex-col justify-center items-center p-5 gap-5.5 animate__animated animate__fadeIn animate__fast">
+        <!-- Headline Icon  -->
+        <div class="rounded-full px-5 py-1.5 font-medium text-center flex items-center justify-center bg-[#34b169]/10">
+           <p class="bg-linear-to-r/oklch from-[#34B169] to-[#34B169] bg-clip-text text-transparent">✨ Interactive Learning</p>
+        </div>
+
+        <!-- Headline -->
+        <div class="flex justify-between items-center text-center">
+            <span class="animate-bounce text-5xl">🪟</span>
+            <h1 class="text-[#34B169] font-bold text-5xl"> My Window Playgrounds</h1>
+        </div>
+
+        <!-- Text -->
+        <p class="text-slate-800 text-xl text-center">
+            <i class="fa-solid fa-leaf"></i>
+            Jelajahi dan pelajari cara browser bekerja dengan interaksi langsung
+        </p>
+    </header>
+
+    <main>
+        <section class="w-[90%] max-w-5xl mx-auto p-5 grid gap-5.5 md:grid-cols-2">
+            <!-- Window Information Start -->
+            <div class="rounded-3xl p-5 shadow-sm bg-[#FDFDFC] md:col-span-2 animate__animated animate__fadeIn animate__fast">
+                <!-- Title -->
+                 <div class="flex text-center justify-cente items-center gap-5 mb-5.5">  
+                     <!-- Icon -->
+                     <div class="h-13 w-13 p-5 flex text-2xl bg-[#34B169]/15 text-[#34B169] items-center justify-center rounded-xl ">
+                        <i class="fa-solid fa-display"></i>
+                     </div>
+
+                     <!-- Heading Text -->
+                     <h1 class="font-medium text-xl">Window Information</h1>
+                 </div>
+
+                 <!-- Card Window Size -->
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <!-- Width Card -->
+                  <div class="px-6 py-5 bg-[#F7F5EE] text-center rounded-xl hover:bg-[#F3EFE3] transition-all duration-150 group">
+                    <h1 class="text-lg text-slate-500 mb-1.5">
+                        <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        Width
+                    </h1>    
+                    
+                    <p class="text-slate-500 group-hover:scale-110 duration-300 transition-all"><span id="widhtSize" class="text-3xl font-semibold text-[#34B169]"></span>px</p>
+                  </div>
+
+                  <!-- Height Card -->
+                  <div class="px-6 py-5 bg-[#F7F5EE] text-center rounded-xl hover:bg-[#F3EFE3] transition-all duration-150 group">
+                    <h1 class="text-lg text-slate-500 mb-1.5">
+                        <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        Height
+                    </h1>    
+                    
+                    <p class="text-slate-500 group-hover:scale-110 duration-300 transition-all"><span id="heightSize" class="text-3xl font-semibold text-[#39AC95]"></span>px</p>
+                  </div>
+                </div>
+            </div>
+            <!-- Window Information End -->
+
+            <!-- Window Button Start -->
+            <div class="rounded-3xl p-5 shadow-sm bg-[#FDFDFC] animate__animated animate__fadeIn animate__fast">
+                <!-- Title -->
+                 <div class="flex text-center items-center gap-5 mb-5.5">  
+                    <!-- Icon -->
+                    <div class="h-13 w-13 p-5 flex text-2xl bg-[#39AC95]/15 text-[#39AC95] items-center justify-center rounded-xl ">
+                       <i class="fa-regular fa-bell"></i>
+                    </div>
+
+                     <!-- Heading Text -->
+                     <h1 class="font-medium text-xl">Window Actions</h1>
+                 </div>
+
+                 <!-- Action Buttons  -->
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <!-- Alert Button -->
+                    <button id="alertBtn" class="px-5 py-3.5 font-medium text-slate-100 bg-[#F49D25] rounded-xl hover:scale-105 hover:shadow-sm duration-150 transition-all cursor-pointer text-xl">
+                        <i class="fa-regular fa-bell"></i>
+                        Show Alert
+                    </button>
+
+                    <!-- Confirm Button -->
+                    <button id="confirmBtn" class="px-5 py-3.5 font-medium text-slate-100 bg-[#269DD9] rounded-xl hover:scale-105 hover:shadow-sm duration-150 transition-all cursor-pointer text-xl">
+                        <i class="fa-regular fa-circle-question"></i>
+                        Show confirm
+                    </button>
+
+                    <!-- Prompt Button -->
+                    <button id="promptBtn" class="px-5 py-3.5 font-medium text-slate-100 bg-[#39AC95] rounded-xl hover:scale-105 hover:shadow-sm duration-150 transition-all cursor-pointer text-xl">
+                        <i class="fa-solid fa-pencil"></i>
+                        Ask Name
+                    </button>
+
+                    <!-- Reload Button -->
+                    <button id="reloadBtn" class="px-5 py-3.5 font-medium text-slate-100 bg-[#34B262] rounded-xl hover:scale-105 hover:shadow-sm duration-150 transition-all cursor-pointer text-xl">
+                        <i class="fa-solid fa-arrow-rotate-right"></i>
+                        Reload Page
+                    </button>
+                </div>
+            </div>
+            <!-- Window Action End -->
+
+            <!-- Interaction Result Start -->
+            <div class="rounded-3xl p-5 shadow-sm bg-[#FDFDFC] animate__animated animate__fadeIn animate__fast">
+                 <!-- Title -->
+                 <div class="flex text-center items-center gap-5 mb-5.5">  
+                    <!-- Icon -->
+                    <div class="h-13 w-13 p-5 flex text-2xl bg-[#34B169]/15 text-[#34B169] items-center justify-center rounded-xl ">
+                       <i class="fa-regular fa-message"></i>
+                    </div>
+
+                     <!-- Heading Text -->
+                     <h1 class="font-medium text-xl">Interaction Result</h1>
+                 </div>
+
+                 <!-- Interaction Result Bubble -->
+                <div class="border-2 border-dotted text-center border-gray-500 py-10 flex items-center justify-center rounded-xl font-medium text-xl bg-[#F3F2ED]" id="interactionResult">
+                  <!-- Interaction -->
+                </div>
+            </div>
+            <!-- Interaction Result End -->
+        </section>
+    </main>
+    
+    <footer>
+        <!-- Text -->
+        <p class="text-slate-500 text-center my-10">
+            <i class="fa-solid fa-leaf"></i>
+            Jelajahi dan pelajari cara browser bekerja dengan interaksi langsung
+        </p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
